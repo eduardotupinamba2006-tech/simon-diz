@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simon Diz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Simon Diz</h1>
+    <p>Melhor sequência: <strong id="best">0</strong></p>
+
+    <div class="simon-board">
+      <div class="pad green" data-color="green"></div>
+      <div class="pad red" data-color="red"></div>
+      <div class="pad yellow" data-color="yellow"></div>
+      <div class="pad blue" data-color="blue"></div>
+      <div class="center">
+        <span id="round">0</span>
+        <button id="start">Iniciar</button>
+      </div>
+    </div>
+    <p id="message" class="message"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
